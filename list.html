@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-background": "#1b1c1c",
+                      "surface": "#fbf9f9",
+                      "surface-bright": "#fbf9f9",
+                      "surface-tint": "#5f5e5e",
+                      "surface-variant": "#e3e2e2",
+                      "inverse-surface": "#303031",
+                      "error-container": "#ffdad6",
+                      "on-surface": "#1b1c1c",
+                      "on-primary-fixed": "#1c1b1b",
+                      "on-error": "#ffffff",
+                      "error": "#ba1a1a",
+                      "secondary-fixed": "#ffdea5",
+                      "tertiary-container": "#1a1c1b",
+                      "surface-container": "#efeded",
+                      "on-surface-variant": "#444748",
+                      "on-secondary": "#ffffff",
+                      "surface-container-high": "#e9e8e7",
+                      "tertiary-fixed": "#e2e3e1",
+                      "outline-variant": "#c4c7c7",
+                      "primary-fixed-dim": "#c8c6c5",
+                      "surface-dim": "#dbdad9",
+                      "surface-container-highest": "#e3e2e2",
+                      "secondary": "#775a19",
+                      "background": "#fbf9f9",
+                      "primary": "#000000",
+                      "on-primary-container": "#858383",
+                      "on-primary": "#ffffff",
+                      "secondary-fixed-dim": "#e9c176",
+                      "on-tertiary": "#ffffff",
+                      "inverse-primary": "#c8c6c5",
+                      "on-error-container": "#93000a",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed-variant": "#5d4201",
+                      "tertiary-fixed-dim": "#c6c7c5",
+                      "on-tertiary-fixed": "#1a1c1b",
+                      "on-secondary-fixed": "#261900",
+                      "inverse-on-surface": "#f2f0f0",
+                      "tertiary": "#000000",
+                      "on-primary-fixed-variant": "#474746",
+                      "secondary-container": "#fed488",
+                      "surface-container-low": "#f5f3f3",
+                      "primary-fixed": "#e5e2e1",
+                      "on-secondary-container": "#785a1a",
+                      "primary-container": "#1c1b1b",
+                      "outline": "#747878",
+                      "on-tertiary-fixed-variant": "#454746",
+                      "on-tertiary-container": "#838483"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "48px",
+                      "xxl": "80px",
+                      "xs": "4px",
+                      "sm": "8px",
+                      "margin": "64px",
+                      "lg": "24px",
+                      "unit": "4px",
+                      "md": "16px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "caption": ["Inter"],
+                      "label-caps": ["Inter"],
+                      "h2": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "h3": ["Inter"],
+                      "h1": ["Inter"]
+              },
+              "fontSize": {
+                      "caption": ["14px", {"lineHeight": "1.4", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "h2": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "h3": ["24px", {"lineHeight": "1.3", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "h1": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "300"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .product-card:hover .quick-add {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-secondary-fixed selection:text-secondary">
+<!-- TopNavBar -->
+<nav class="sticky top-0 w-full z-50 flex justify-between items-center px-margin py-md bg-surface/95 backdrop-blur-sm border-b border-outline-variant dark:border-on-surface-variant">
+<div class="flex items-center gap-xl">
+<a href="index.html" class="text-h3 font-h3 font-bold tracking-widest text-primary dark:text-on-primary cursor-pointer">LUXE ATELIER</a>
+<div class="hidden md:flex gap-lg">
+<a class="font-label-caps text-label-caps text-primary dark:text-secondary-fixed-dim border-b border-primary pb-1 cursor-pointer transition-all duration-300" href="list.html">系列首選</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-300 cursor-pointer" href="index.html">永續時尚</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-300 cursor-pointer" href="index.html">品牌故事</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-300 cursor-pointer" href="list.html">專屬訂製</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="flex items-center border-b border-outline px-sm py-xs">
+<span class="material-symbols-outlined text-outline text-[20px]">search</span>
+</div>
+<div class="flex gap-md">
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary transition-colors" data-icon="person">person</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary transition-colors" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</div>
+</nav>
+<main class="max-w-[1440px] mx-auto px-margin py-xxl">
+<!-- Title & Utility Header -->
+<header class="mb-xxl">
+<h1 class="font-h1 text-h1 mb-lg">2026 春夏新款</h1>
+<div class="flex justify-between items-end border-b border-outline-variant pb-md">
+<p class="font-caption text-caption text-on-surface-variant">顯示 24 件商品中的 12 件</p>
+<div class="flex gap-lg items-center">
+<div class="relative group cursor-pointer">
+<div class="flex items-center gap-xs font-label-caps text-label-caps">
+                            排序方式: 最新上架
+                            <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</div>
+<div class="absolute right-0 top-full mt-sm w-48 bg-surface shadow-lg border border-outline-variant opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-10 p-sm">
+<div class="py-xs px-sm hover:bg-surface-container font-label-caps text-label-caps">最新上架</div>
+<div class="py-xs px-sm hover:bg-surface-container font-label-caps text-label-caps">價格由高到低</div>
+<div class="py-xs px-sm hover:bg-surface-container font-label-caps text-label-caps">熱門程度</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<div class="flex gap-xxl">
+<!-- Sidebar Filter -->
+<aside class="w-64 flex-shrink-0 flex flex-col gap-xl">
+<!-- Categories -->
+<div>
+<h3 class="font-label-caps text-label-caps mb-md tracking-wider">類別</h3>
+<ul class="flex flex-col gap-sm">
+<li class="flex items-center gap-sm">
+<input class="rounded-none border-primary text-primary focus:ring-0" id="cat-m" type="checkbox"/>
+<label class="font-body-md text-body-md" for="cat-m">男裝</label>
+</li>
+<li class="flex items-center gap-sm">
+<input class="rounded-none border-primary text-primary focus:ring-0" id="cat-w" type="checkbox"/>
+<label class="font-body-md text-body-md" for="cat-w">女裝</label>
+</li>
+<li class="flex items-center gap-sm">
+<input class="rounded-none border-primary text-primary focus:ring-0" id="cat-a" type="checkbox"/>
+<label class="font-body-md text-body-md" for="cat-a">配件</label>
+</li>
+</ul>
+</div>
+<!-- Price Range -->
+<div>
+<h3 class="font-label-caps text-label-caps mb-md tracking-wider">價格區間</h3>
+<div class="px-xs">
+<input class="w-full h-1 bg-surface-variant appearance-none cursor-pointer accent-primary" max="100000" min="0" step="1000" type="range"/>
+<div class="flex justify-between mt-sm font-caption text-caption text-on-surface-variant">
+<span>NT$ 0</span>
+<span>NT$ 100,000</span>
+</div>
+</div>
+</div>
+<!-- Sizes -->
+<div>
+<h3 class="font-label-caps text-label-caps mb-md tracking-wider">尺寸</h3>
+<div class="flex flex-wrap gap-sm">
+<button class="w-10 h-10 border border-outline-variant flex items-center justify-center font-caption hover:border-primary transition-colors">XS</button>
+<button class="w-10 h-10 border border-primary flex items-center justify-center font-caption">S</button>
+<button class="w-10 h-10 border border-outline-variant flex items-center justify-center font-caption hover:border-primary transition-colors">M</button>
+<button class="w-10 h-10 border border-outline-variant flex items-center justify-center font-caption hover:border-primary transition-colors">L</button>
+<button class="w-10 h-10 border border-outline-variant flex items-center justify-center font-caption hover:border-primary transition-colors">XL</button>
+</div>
+</div>
+<!-- Colors -->
+<div>
+<h3 class="font-label-caps text-label-caps mb-md tracking-wider">顏色</h3>
+<div class="flex flex-col gap-sm">
+<label class="flex items-center gap-sm cursor-pointer group">
+<span class="w-4 h-4 rounded-full bg-[#1A1A1A] border border-outline-variant"></span>
+<span class="font-body-md text-body-md group-hover:text-secondary transition-colors">Black</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer group">
+<span class="w-4 h-4 rounded-full bg-[#FFFFFF] border border-outline-variant"></span>
+<span class="font-body-md text-body-md group-hover:text-secondary transition-colors">White</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer group">
+<span class="w-4 h-4 rounded-full bg-[#C5A059] border border-outline-variant"></span>
+<span class="font-body-md text-body-md group-hover:text-secondary transition-colors">Gold</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer group">
+<span class="w-4 h-4 rounded-full bg-[#D2B48C] border border-outline-variant"></span>
+<span class="font-body-md text-body-md group-hover:text-secondary transition-colors">Sand</span>
+</label>
+<label class="flex items-center gap-sm cursor-pointer group">
+<span class="w-4 h-4 rounded-full bg-[#36454F] border border-outline-variant"></span>
+<span class="font-body-md text-body-md group-hover:text-secondary transition-colors">Charcoal</span>
+</label>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<section class="flex-grow">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-gutter gap-y-xl">
+<!-- Product Card 1 -->
+<a href="detail.html" class="product-card group relative flex flex-col gap-sm">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A high-end editorial fashion shot of a minimalist black silk evening gown displayed in a bright, modern studio. The lighting is soft and cinematic, highlighting the fabric's rich texture and fluid drape. The overall aesthetic is one of quiet luxury and sophisticated elegance, utilizing a monochromatic palette with deep blacks and clean whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1hFn1I3S5s_cU0NJkdHUg-_6Uny0MKkEofckt-jm9S6zJIpW3DfQFEgCTg_7cxlWKBiH-6Jrx_5jQVhgzokC8jp4Oa0AJ9s1IDenYNnhrnOfORqVRtxTHR0jpr4q2_z4dU6aLBTq0DHBadekuSd6wN78ukA5pJC7xpPbeqMjH46zGiHQsaoXqJRENMa33FPgBQWPeU7fU9IZnAFOk_tDw-HQIUiOwM2orb5e11GDpbJxZ-ly2GZF8zF0RiZ5ZZ5oYErCsMR6IZd4"/>
+<button class="quick-add absolute bottom-0 left-0 w-full py-md bg-primary/90 text-on-primary font-label-caps text-label-caps opacity-0 translate-y-4 transition-all duration-300 hover:bg-secondary">
+                                快速加入購物車
+                            </button>
+</div>
+<div class="text-center mt-sm">
+<span class="font-label-caps text-[10px] tracking-widest text-on-surface-variant">LUXE ATELIER</span>
+<h4 class="font-body-md text-body-md font-medium">絲絨長款連身裙</h4>
+<p class="font-body-md text-body-md mt-xs">NT$ 42,500</p>
+<div class="flex justify-center gap-xs mt-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-[#1A1A1A]"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#36454F]"></span>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<a href="detail.html" class="product-card group relative flex flex-col gap-sm">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A premium structured camel hair overcoat presented in a minimalist gallery setting. The lighting is neutral and even, emphasizing the sharp tailoring and high-quality natural fibers. The scene evokes a sense of timeless style and artisanal craftsmanship, consistent with a high-end luxury boutique experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9LS91Y7hoRf1VE516ImqUJ_MwucLEjJVkMuIITIAunL5LefeFrxolVo-2nK9apAMO0VvejIchyuBOckH91yabnBWIqh4nIB7-1VNV22xmAUEa8EsCCkeiVuvCMs9xAIeiCuCpIL7wxW4Sngcp-MwERYsQx-I_hl4KK5Sw3vtP4ddqHClYZbYRo3J4DdouIBqFAahFLyddZVzX3W_0UFBe6hOpfUY-St9yM9-IRj4lVLeY4TpPbMs99ME-ttb_LDPqmun8RnA0TOU"/>
+<button class="quick-add absolute bottom-0 left-0 w-full py-md bg-primary/90 text-on-primary font-label-caps text-label-caps opacity-0 translate-y-4 transition-all duration-300 hover:bg-secondary">
+                                快速加入購物車
+                            </button>
+</div>
+<div class="text-center mt-sm">
+<span class="font-label-caps text-[10px] tracking-widest text-on-surface-variant">LUXE ATELIER</span>
+<h4 class="font-body-md text-body-md font-medium">羊絨大衣</h4>
+<p class="font-body-md text-body-md mt-xs">NT$ 88,000</p>
+<div class="flex justify-center gap-xs mt-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-[#D2B48C]"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#1A1A1A]"></span>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<a href="detail.html" class="product-card group relative flex flex-col gap-sm">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a luxury leather accessory, a minimalist structured handbag, resting on a polished marble surface. The lighting is sophisticated and directional, creating soft shadows that define the bag's clean lines. The palette is dominated by neutral sand tones and crisp whites, radiating an atmosphere of exclusive artisan quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXkb5CF7sB_Xd3K4vYtuNWX4CM4LvFBHvRD3p2A_nOI1lS80fNTGx4Hd0UnApZ-_P8tqrj5e3lzu1sf2c0KIoeLeoaeWU_Fy6fx51_EyypLAig7UbHPy39sKpP3kH7u37gWISFZGjwUj_uo4StGe5JymGm6hbIQPc8FG4zW8OPeyWnIJLpP1gq7bGmWlGIMA9Sq9roRWpMCnC1YMGX6CNpnvcWLrWDe1W6Ly_P6T4wZZ_Js4B-XTmRAaPNVhgaurdXVFK_eCLDR90"/>
+<button class="quick-add absolute bottom-0 left-0 w-full py-md bg-primary/90 text-on-primary font-label-caps text-label-caps opacity-0 translate-y-4 transition-all duration-300 hover:bg-secondary">
+                                快速加入購物車
+                            </button>
+</div>
+<div class="text-center mt-sm">
+<span class="font-label-caps text-[10px] tracking-widest text-on-surface-variant">LUXE ATELIER</span>
+<h4 class="font-body-md text-body-md font-medium">手工真皮手拿包</h4>
+<p class="font-body-md text-body-md mt-xs">NT$ 56,000</p>
+<div class="flex justify-center gap-xs mt-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-[#C5A059]"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#FFFFFF]"></span>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<a href="detail.html" class="product-card group relative flex flex-col gap-sm">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="High-end menswear suiting detail, showing a perfectly tailored charcoal grey jacket sleeve with horn buttons. The image is set against a clean, light grey architectural background, focusing on the precision of the stitching. The mood is confident and refined, showcasing a minimalist aesthetic through exceptional material quality and sharp geometry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvQ76pSwy-evexXLNV2hz849X_fbzVHNLTjrsVWFdjjyfXN2hgVMYcU61GNvwRpzy1sVMHtLIL8wN_5vSl8mU7GTjSSLHMHhaFxjulnELG1DJ5f23CEIVQFg3d2K4pNF5HLl2ednKPN1ksarBGpu6lg3fsh1VpXCMzrRbkjPo_4MT9NNQ8pIvNiXh0evHWogKiP8tZwxDNiTheXeVfHh9CkCYV6e3laMEfm8HOwQ8Kodr58PZdd-2CnJMHo-7sKxlr_T5F4Z_EYY8"/>
+<button class="quick-add absolute bottom-0 left-0 w-full py-md bg-primary/90 text-on-primary font-label-caps text-label-caps opacity-0 translate-y-4 transition-all duration-300 hover:bg-secondary">
+                                快速加入購物車
+                            </button>
+</div>
+<div class="text-center mt-sm">
+<span class="font-label-caps text-[10px] tracking-widest text-on-surface-variant">LUXE ATELIER</span>
+<h4 class="font-body-md text-body-md font-medium">定制羊毛西裝</h4>
+<p class="font-body-md text-body-md mt-xs">NT$ 92,000</p>
+<div class="flex justify-center gap-xs mt-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-[#36454F]"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#1A1A1A]"></span>
+</div>
+</div>
+</div>
+<!-- Repeat Rows (Placeholders for Grid visualization) -->
+<a href="detail.html" class="product-card group relative flex flex-col gap-sm">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist white linen shirt for summer, elegantly draped on a simple stand in a sunlit loft space. The aesthetic is clean and breezy, with bright high-key lighting that emphasizes the breathable texture of the natural fabric. The color palette is strictly white and pale wood tones, reflecting a sustainable and luxury lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG5dmnu8nrKKezZp0m-8HiZhpSJjJKMxkahAgyUktHM1LVXC31uPDkcokEk8R29cacWxoLkT_qAmtqd5ZBbwTjhtBQpatAPSgnYNECV2HpnPWU-1fPDHwEfTVS1YSXCCRq0CHoAise9_WIrzWO62cWiKscPgVe_0ARo4SMmALKuhbf3-MhVvAJeLiGSJLC4djD1nBVHIE2Bxq3ItQdmgt0rA0lUqThVxwIOxbjEG1pP59yImx36KZzW7ntzKNlXQBmLpkEckPCh8Q"/>
+<button class="quick-add absolute bottom-0 left-0 w-full py-md bg-primary/90 text-on-primary font-label-caps text-label-caps opacity-0 translate-y-4 transition-all duration-300 hover:bg-secondary">
+                                快速加入購物車
+                            </button>
+</div>
+<div class="text-center mt-sm">
+<span class="font-label-caps text-[10px] tracking-widest text-on-surface-variant">LUXE ATELIER</span>
+<h4 class="font-body-md text-body-md font-medium">亞麻休閒襯衫</h4>
+<p class="font-body-md text-body-md mt-xs">NT$ 18,500</p>
+</div>
+</div>
+<a href="detail.html" class="product-card group relative flex flex-col gap-sm">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Modern sculptural jewelry piece, a gold cuff bracelet, displayed against a stark black background. The lighting is dramatic and focused, catching the golden highlights and creating a sharp, high-contrast visual. The aesthetic is extremely minimalist and high-end, targeting a sophisticated, design-conscious audience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxYsQF033P7i-Ubov0fPdW2FTXR4_TEj6fWdi090K5dRKR8Ck6JcSg6PIYgIh8AifjC3vLQNkelsGrzLOdofL8MvgnBKduisKiMLD4lJx9-CMfHK9bGt67kjKgmmExQPJeJ-zabGvTyIulRuw98cnVPmGyepkNNgmxli9Wut1Srmmv4Cd-SFTRJqnSuhfAUSnAvofaf66xm_YeXv99T4CgME6UeFEcRVmf2PRtbr1FgJ4nwzgTp92mltoDy2FDOhVcvRv_8gRXLRo"/>
+<button class="quick-add absolute bottom-0 left-0 w-full py-md bg-primary/90 text-on-primary font-label-caps text-label-caps opacity-0 translate-y-4 transition-all duration-300 hover:bg-secondary">
+                                快速加入購物車
+                            </button>
+</div>
+<div class="text-center mt-sm">
+<span class="font-label-caps text-[10px] tracking-widest text-on-surface-variant">LUXE ATELIER</span>
+<h4 class="font-body-md text-body-md font-medium">24K 鍍金手鐲</h4>
+<p class="font-body-md text-body-md mt-xs">NT$ 32,000</p>
+</div>
+</div>
+<a href="detail.html" class="product-card group relative flex flex-col gap-sm">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Editorial shot of premium leather minimalist sneakers in pristine white. The shoes are placed on a floating transparent pedestal in a vast gallery environment. The lighting is crisp and modern, emphasizing the clean silhouette and high-quality materials. The color scheme is purely white and neutral grey, embodying luxury sport aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA537T2gxrzd1DEmlVhfUiT0_9w4G45VWLsYUamrkdr1pJw-tCFlab-veSEhHkVriO0YcpK-4hlRYTRXJLWFFIwf8Xwf6tdGHPeVqSlyzBe59TmfzZ46la0P65ydIOK0dmkjOKo_hue9YvUw1l0kbTOgJymhqs3nthK1BPp1vF3t4pBpYFUBwLErA8mt7BsYAJN5sLGV0JvWPhLezJ5St9GFUBikKKBjhoutYiEXfND0Rkf_nJZ5Kx-sSxFl-rhnGIKc8yinvTmIYE"/>
+<button class="quick-add absolute bottom-0 left-0 w-full py-md bg-primary/90 text-on-primary font-label-caps text-label-caps opacity-0 translate-y-4 transition-all duration-300 hover:bg-secondary">
+                                快速加入購物車
+                            </button>
+</div>
+<div class="text-center mt-sm">
+<span class="font-label-caps text-[10px] tracking-widest text-on-surface-variant">LUXE ATELIER</span>
+<h4 class="font-body-md text-body-md font-medium">簡約皮革運動鞋</h4>
+<p class="font-body-md text-body-md mt-xs">NT$ 26,000</p>
+</div>
+</div>
+<a href="detail.html" class="product-card group relative flex flex-col gap-sm">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A curated collection of high-end eyewear, featuring a pair of classic black frame sunglasses on a sand-colored surface. The lighting is reminiscent of a sunset, casting long, soft shadows. The overall feel is one of vacation luxury and quiet sophistication, using a palette of warm beiges and deep blacks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMbT6rvD9beMED6Z79LdvPnpEBquVI4Z9JA7yizJ5E-BdpO0LZrcatGfJt1JNWzSn2rEsK_csZ1zjCAFESeC5gC83mzlF4QFabX7xmxlF_E0U5dN4s8i_c7fvpP9oI13F51yFo6fxxa7e5QTjcw70tbuJDOodPvCoCk3w6iWlnt0T0ywqxIT5Gd1xew2KLS6Hf1B5zmamj246gHoSpPsssTwXEqzeDOFnm_hBkTuaCmf4SqzlzMhxE58jAAUoUiBVRVUTv4O8CzJw"/>
+<button class="quick-add absolute bottom-0 left-0 w-full py-md bg-primary/90 text-on-primary font-label-caps text-label-caps opacity-0 translate-y-4 transition-all duration-300 hover:bg-secondary">
+                                快速加入購物車
+                            </button>
+</div>
+<div class="text-center mt-sm">
+<span class="font-label-caps text-[10px] tracking-widest text-on-surface-variant">LUXE ATELIER</span>
+<h4 class="font-body-md text-body-md font-medium">手工玳瑁框墨鏡</h4>
+<p class="font-body-md text-body-md mt-xs">NT$ 12,800</p>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-xxl flex justify-center items-center gap-lg">
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary transition-colors" data-icon="chevron_left">chevron_left</span>
+<div class="flex gap-md items-center">
+<span class="font-label-caps text-label-caps cursor-pointer text-primary border-b border-primary">1</span>
+<span class="font-label-caps text-label-caps cursor-pointer text-on-surface-variant hover:text-primary transition-colors">2</span>
+<span class="font-label-caps text-label-caps cursor-pointer text-on-surface-variant hover:text-primary transition-colors">3</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">...</span>
+<span class="font-label-caps text-label-caps cursor-pointer text-on-surface-variant hover:text-primary transition-colors">10</span>
+</div>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full px-margin py-xxl flex flex-col md:flex-row justify-between items-start md:items-center gap-lg bg-surface-container-low dark:bg-on-background border-t border-outline-variant dark:border-on-surface-variant">
+<div class="flex flex-col gap-sm">
+<a href="index.html" class="text-h3 font-h3 text-primary dark:text-on-primary">LUXE ATELIER</a>
+<p class="font-caption text-caption text-on-surface-variant dark:text-surface-variant max-w-xs">
+                © 2024 LUXE ATELIER. 尊崇永續，極致工藝。
+            </p>
+</div>
+<div class="flex flex-wrap gap-xl">
+<div class="flex flex-col gap-xs">
+<h4 class="font-label-caps text-label-caps mb-sm">客戶服務</h4>
+<a class="font-caption text-caption text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors" href="#">聯繫我們</a>
+<a class="font-caption text-caption text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors" href="#">配送與退貨</a>
+</div>
+<div class="flex flex-col gap-xs">
+<h4 class="font-label-caps text-label-caps mb-sm">法律與隱私</h4>
+<a class="font-caption text-caption text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors" href="#">隱私條款</a>
+<a class="font-caption text-caption text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors" href="#">服務細則</a>
+</div>
+</div>
+<div class="flex gap-md">
+<span class="material-symbols-outlined text-[20px] opacity-80 hover:opacity-100 transition-opacity cursor-pointer">language</span>
+<span class="font-label-caps text-label-caps">TWD | 繁體中文</span>
+</div>
+</footer>
+</body></html>

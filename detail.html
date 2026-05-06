@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#000000",
+                    "surface-bright": "#fbf9f9",
+                    "surface-container-low": "#f5f3f3",
+                    "surface-container-highest": "#e3e2e2",
+                    "tertiary-container": "#1a1c1b",
+                    "surface-dim": "#dbdad9",
+                    "on-tertiary-container": "#838483",
+                    "on-surface": "#1b1c1c",
+                    "secondary-fixed": "#ffdea5",
+                    "surface": "#fbf9f9",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#e5e2e1",
+                    "on-surface-variant": "#444748",
+                    "on-secondary-fixed": "#261900",
+                    "on-primary-container": "#858383",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#5f5e5e",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "background": "#fbf9f9",
+                    "tertiary-fixed": "#e2e3e1",
+                    "secondary-fixed-dim": "#e9c176",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#fed488",
+                    "on-primary-fixed": "#1c1b1b",
+                    "secondary": "#775a19",
+                    "inverse-primary": "#c8c6c5",
+                    "inverse-on-surface": "#f2f0f0",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#1c1b1b",
+                    "on-tertiary-fixed": "#1a1c1b",
+                    "on-background": "#1b1c1c",
+                    "on-tertiary-fixed-variant": "#454746",
+                    "on-primary-fixed-variant": "#474746",
+                    "primary": "#000000",
+                    "error": "#ba1a1a",
+                    "surface-variant": "#e3e2e2",
+                    "outline": "#747878",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#303031",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#785a1a",
+                    "surface-container-high": "#e9e8e7",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed-dim": "#c6c7c5",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "surface-container": "#efeded",
+                    "outline-variant": "#c4c7c7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin": "64px",
+                    "xl": "48px",
+                    "sm": "8px",
+                    "lg": "24px",
+                    "xxl": "80px",
+                    "xs": "4px",
+                    "unit": "4px",
+                    "md": "16px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "h2": ["Inter"],
+                    "caption": ["Inter"],
+                    "h3": ["Inter"],
+                    "body-md": ["Inter"],
+                    "h1": ["Inter"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "h2": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "caption": ["14px", {"lineHeight": "1.4", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "h3": ["24px", {"lineHeight": "1.3", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "h1": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "300"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fbf9f9;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-tertiary border-b border-outline-variant dark:border-tertiary-container h-20 flex justify-between items-center px-margin">
+<div class="flex items-center gap-xl">
+<a href="index.html" class="font-h3 text-h3 font-light tracking-tighter text-primary dark:text-on-tertiary cursor-pointer">LUXE ATELIER</a>
+<nav class="hidden md:flex gap-lg">
+<a class="font-label-caps text-label-caps tracking-widest text-secondary dark:text-secondary-fixed-dim border-b border-secondary cursor-pointer transition-transform duration-200 active:scale-95" href="list.html">Collections</a>
+<a class="font-label-caps text-label-caps tracking-widest text-on-surface dark:text-on-tertiary-container hover:text-secondary transition-colors duration-300 cursor-pointer transition-transform duration-200 active:scale-95" href="index.html">Sustainability</a>
+<a class="font-label-caps text-label-caps tracking-widest text-on-surface dark:text-on-tertiary-container hover:text-secondary transition-colors duration-300 cursor-pointer transition-transform duration-200 active:scale-95" href="index.html">Brand Story</a>
+<a class="font-label-caps text-label-caps tracking-widest text-on-surface dark:text-on-tertiary-container hover:text-secondary transition-colors duration-300 cursor-pointer transition-transform duration-200 active:scale-95" href="list.html">Bespoke</a>
+</nav>
+</div>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined cursor-pointer text-primary dark:text-on-tertiary hover:text-secondary transition-all duration-300" data-icon="search">search</button>
+<button class="material-symbols-outlined cursor-pointer text-primary dark:text-on-tertiary hover:text-secondary transition-all duration-300" data-icon="person">person</button>
+<button class="material-symbols-outlined cursor-pointer text-primary dark:text-on-tertiary hover:text-secondary transition-all duration-300" data-icon="shopping_bag">shopping_bag</button>
+</div>
+</header>
+<main class="pt-xxl mt-20">
+<!-- PDP Hero Section -->
+<div class="max-w-[1440px] mx-auto px-margin grid grid-cols-1 md:grid-cols-12 gap-xxl mb-xxl">
+<!-- Product Gallery (Left) -->
+<div class="md:col-span-7 flex flex-col gap-lg">
+<div class="aspect-[4/5] w-full overflow-hidden bg-surface-container">
+<img alt="義大利工坊手工剪裁西裝外套" class="w-full h-full object-cover grayscale-[0.2]" data-alt="A high-end, exquisitely tailored Italian handmade suit jacket displayed in a minimalist, bright gallery setting. The lighting is soft and architectural, highlighting the fine texture of the premium wool fabric. The aesthetic is monochromatic and sophisticated, utilizing the Luxe Atelier brand's quiet luxury palette of soft whites and deep charcoal tones. The overall mood is serene, professional, and timelessly elegant." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiGNuSGD2r__e0KioZK1k2f6Nom-BHxv__1F7r0K6D0V_gp-qNTOl3TgUSLvGBsd334uYrX0r10D00lkt2GaFU3qOl8qbn4g5YA8z7An9-wxMLAoXubd7ZhT9_dSOxZY0IZFbW-fuNKj7iiyYpnfZ6_VoJIYc8Qa0cnT5WofJbIG1K9zdH3wRUGy2QZHt4ly3FdTw_x7SSBbeCv4RUWuNgcnLHQXMOWQ6X2RnmlMDdvum6QijI5kskQ5yxmFJMi_SC3WDrh16Yabs"/>
+</div>
+<div class="grid grid-cols-4 gap-md">
+<div class="aspect-square bg-surface-container cursor-pointer border border-primary">
+<img alt="Thumbnail 1" class="w-full h-full object-cover" data-alt="A detailed close-up shot of the lapel and stitching of a handmade Italian suit jacket. The lighting is crisp and clean, emphasizing the artisanal craftsmanship and the high-quality texture of the material. The background is a soft, neutral grey to maintain a minimalist and luxurious light-mode aesthetic consistent with high-end fashion editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3MBcez6giKZkt7ViJml7-8s_atMNZJGwecBuKKQLlmY5__BujYSTg_tqpyW2FSE_s4-Za1FFSQ2Ds5cz9ZuLn9ORrfcsKyyBz6cw5BpBx3d0WSAuEfRewPTius0ZHWHNMu50ej7PKltsp-pRnQO2qJStn5-vYKZvbm7qy5xW9cXv0AwlkP7pgVhRWDkhoo8lU9zqbSq8cZuLDRxebMeT81Ur9MPxXbbD_ceFaAvDxdSLYpSv5jmmskQLijg1O6XilDmX_RmPwb-A"/>
+</div>
+<div class="aspect-square bg-surface-container cursor-pointer hover:opacity-80 transition-opacity">
+<img alt="Thumbnail 2" class="w-full h-full object-cover" data-alt="The back view of a tailored suit jacket on a minimalist dress form. The silhouette is sharp and clean, set against a pristine off-white studio background. The lighting creates subtle shadows that define the garment's structure, reflecting the minimalist and sustainable luxury brand identity. The color palette is restricted to charcoal and light grey for a sophisticated feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD84TWAglxscN3jpinHY41MJUlqgYtt1VP1vc1og0LkXIPNhCCmCNilEiF1LIEMWNeFnvOns0sKj2UfjEWIsWbeeoiTcBlHSvieVL7kgyqyzD8ivM39e-oCE5iVP7En6of6B6w_93AXxkdZMi520x1T-e635cACF007ZYx4eTeIZUqtDo06VptKchtaNjpiiUEtA9hljAAVOsEshV2vq55zN_daWd40OBYIZw6GRdKZumbPawu9nqW8BpGTn8_SjXkyeOJRtGNn_Fw"/>
+</div>
+<div class="aspect-square bg-surface-container cursor-pointer hover:opacity-80 transition-opacity">
+<img alt="Thumbnail 3" class="w-full h-full object-cover" data-alt="A macro shot focusing on the high-quality buttons and sleeve detail of a luxury suit jacket. The focus is sharp on the texture of the fabric and the subtle shimmer of the horn buttons. The overall atmosphere is quiet and intentional, aligned with the 'less is more' philosophy of Luxe Atelier fashion branding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx8jtTuj2zpCfeBwYomxEc4upUswA6p17iSttqqkQL6gAiqXwp691qnMbOuEk7pRbTDavZL8fJ-hWtCjeA0i5DPJ6FL-hC4BE7S9am3V4RJquSI-yNAmmiZOVqdErIQJPTbHR1c4Gdu0NECVEt-uRIGdnk4KJbVgfvuTDqqYXm9DTER2phD_PjR0r5pfwplCLeNkds4Wd6uTsCBgmX0leuEpGesreKZ56ym7Tn7EYK7-BAiuwcGDssOhvBciSOINs__snw5F78aSA"/>
+</div>
+<div class="aspect-square bg-surface-container cursor-pointer hover:opacity-80 transition-opacity">
+<img alt="Thumbnail 4" class="w-full h-full object-cover" data-alt="A lifestyle product shot showing a tailored suit jacket hanging in a spacious, modern walk-in closet with minimalist wooden accents. The lighting is natural and bright, conveying a sense of exclusivity and high-end lifestyle. The visual style is curated and calm, emphasizing the longevity and sustainability of the garment within a luxury wardrobe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1AqpTqxIOQGmdJ0Td0cQsa2OUNN9pfh4cd_A0zl5Hq1Jk4Zug6ebmLNnPBlruvKQbRSCbV5sRB4evvy3KYbsseUrq_H5tFOm48amUuW_nNLDHrMWjNE5UOucAkp-LQisOzm4mSO72IboiPwOeUvh_z98P-E_NlLaPXxJWQioKTjteBC8-3WyeYXZXP0UYZLac3RodAB0kf7FxyflFHFddfPXWurRobnIGJICRuc3TkCnqN4xHCGwBRXKBJ8zibid8gmXSMnUvLCg"/>
+</div>
+</div>
+</div>
+<!-- Product Info (Right) -->
+<div class="md:col-span-5 flex flex-col pt-md">
+<div class="mb-lg">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">LUXE ATELIER</span>
+<h2 class="font-h2 text-h2 mt-sm mb-xs">義大利工坊手工剪裁西裝外套</h2>
+<p class="font-caption text-caption text-on-surface-variant">SKU: LA-2026-SS-001</p>
+</div>
+<div class="mb-xl">
+<span class="font-h3 text-h3 text-primary">NT$ 88,000</span>
+</div>
+<!-- Color Selector -->
+<div class="mb-lg">
+<h3 class="font-label-caps text-label-caps mb-md">顏色 / COLOR</h3>
+<div class="flex gap-md">
+<button class="w-8 h-8 bg-[#1a1a1a] ring-2 ring-offset-2 ring-primary border border-outline-variant transition-all"></button>
+<button class="w-8 h-8 bg-[#4a4a4a] hover:ring-2 hover:ring-offset-2 hover:ring-outline transition-all"></button>
+<button class="w-8 h-8 bg-[#d7ccc8] hover:ring-2 hover:ring-offset-2 hover:ring-outline transition-all"></button>
+</div>
+</div>
+<!-- Size Selector -->
+<div class="mb-lg">
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-label-caps text-label-caps">尺寸 / SIZE</h3>
+<button class="font-label-caps text-label-caps text-on-surface-variant underline hover:text-primary transition-colors">尺寸對照表</button>
+</div>
+<div class="flex flex-wrap gap-sm">
+<button class="min-w-[56px] h-12 border border-outline-variant font-label-caps text-label-caps hover:border-primary transition-all">XS</button>
+<button class="min-w-[56px] h-12 border border-primary font-label-caps text-label-caps bg-primary text-on-primary">S</button>
+<button class="min-w-[56px] h-12 border border-outline-variant font-label-caps text-label-caps hover:border-primary transition-all">M</button>
+<button class="min-w-[56px] h-12 border border-outline-variant font-label-caps text-label-caps hover:border-primary transition-all">L</button>
+<button class="min-w-[56px] h-12 border border-outline-variant font-label-caps text-label-caps hover:border-primary transition-all opacity-40 cursor-not-allowed">XL</button>
+</div>
+</div>
+<!-- Quantity -->
+<div class="mb-xl">
+<h3 class="font-label-caps text-label-caps mb-md">數量 / QUANTITY</h3>
+<div class="flex items-center w-32 h-12 border border-outline-variant">
+<button class="flex-1 h-full hover:bg-surface-container transition-colors">-</button>
+<span class="flex-1 text-center font-body-md">1</span>
+<button class="flex-1 h-full hover:bg-surface-container transition-colors">+</button>
+</div>
+</div>
+<!-- CTAs -->
+<div class="flex flex-col gap-md mb-xxl">
+<button class="w-full h-14 bg-primary text-on-primary font-label-caps text-label-caps tracking-widest hover:bg-secondary transition-all duration-300 flex items-center justify-center gap-md">
+                        加入購物車
+                    </button>
+<button class="w-full h-14 border border-primary text-primary font-label-caps text-label-caps tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
+                        立即購買
+                    </button>
+</div>
+<!-- Accordions -->
+<div class="border-t border-outline-variant">
+<div class="py-md border-b border-outline-variant cursor-pointer group">
+<div class="flex justify-between items-center">
+<span class="font-label-caps text-label-caps">商品描述</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">add</span>
+</div>
+</div>
+<div class="py-md border-b border-outline-variant cursor-pointer group">
+<div class="flex justify-between items-center">
+<span class="font-label-caps text-label-caps">材質與成分</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">add</span>
+</div>
+</div>
+<div class="py-md border-b border-outline-variant cursor-pointer group">
+<div class="flex justify-between items-center">
+<span class="font-label-caps text-label-caps">洗滌建議</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">add</span>
+</div>
+</div>
+<div class="py-md border-b border-outline-variant cursor-pointer group">
+<div class="flex justify-between items-center">
+<span class="font-label-caps text-label-caps">運送與退換貨</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">add</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Related Products -->
+<section class="max-w-[1440px] mx-auto px-margin py-xxl bg-surface-container-low">
+<h2 class="font-h3 text-h3 mb-xl text-center">您可能也會喜歡</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Related Item 1 -->
+<a href="detail.html" class="flex flex-col gap-md group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-surface">
+<img alt="Related 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A luxury silk-blend button-up shirt in a refined ivory color, displayed in a high-key studio environment. The fabric drapes elegantly, showcasing its soft sheen under subtle, sophisticated lighting. The background is a clean, neutral tone to highlight the minimalist design and high-end quality of the garment, consistent with the Luxe Atelier quiet luxury visual language." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdBytWECvW6PrOM6cJg81_GkFGJ2vqnLv_cT9AvElm2sV2OhF9TyijA7Fp7hinchsYnkVFKOSq9SMiZ0RnEHGJTrnafFV2gwsWPiNOotMR48EQ8hIhxYNDKEUQHfZRcW5-fajuahEw0wTYKH5DGqPq7eddyOpWNwyqTLdkScp49LwjvM0EFs2ApIM7XlfuJaP3oqX4vLRZ5qWrGW1CyGZYy0wVIvCf_7RcpQf1sayu3hTj9dEpYH-1pJnYtKcMuKpmHO1JytHXGnM"/>
+</div>
+<div class="text-center">
+<p class="font-body-md text-on-surface">頂級絲綢正裝襯衫</p>
+<p class="font-caption text-on-surface-variant mt-xs">NT$ 12,800</p>
+</div>
+</div>
+<!-- Related Item 2 -->
+<a href="detail.html" class="flex flex-col gap-md group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-surface">
+<img alt="Related 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A tailored pair of charcoal wool trousers presented in a minimalist, architectural space. The lighting is dramatic yet soft, creating depth and emphasizing the sharp creases and fine fabric texture. The aesthetic is modern and exclusive, adhering to the brand's commitment to timeless style and premium craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPJMxNz29LA3UWBrbDpy1qsytNaNZQyopcBdsTq6kxSZuvkfXNsbek9XfzBVRoXa-MIXL-oXa-Fn0TpxBvBmijruXAWDfrEagIVugMgOxzjvx-wo_E0TX24PfKNaHcJioXrRWbn8HRtuf78Ym7rg9zSjHTvWvyVMuu73fYXxXX7S_p281oa1T06ZmFtDSW29PMhN4aG-kuUbA6L0d27q2z4zShGUvTuYdvVUxJdlUfs_kwUuBaRVY6vUYs6Flauw3Kpv3T2tWMdks"/>
+</div>
+<div class="text-center">
+<p class="font-body-md text-on-surface">精紡羊毛西裝長褲</p>
+<p class="font-caption text-on-surface-variant mt-xs">NT$ 24,000</p>
+</div>
+</div>
+<!-- Related Item 3 -->
+<a href="detail.html" class="flex flex-col gap-md group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-surface">
+<img alt="Related 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A luxurious cashmere turtleneck sweater in a soft sand color, captured in a bright and airy studio. The image focus is on the rich, soft texture of the knit. The color palette is warm yet neutral, reflecting a sense of sustainable luxury and high-end minimalism. The mood is calm and elevated, fitting for a premium fashion boutique." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc-CM5wpHfbhMmYoMOY8l1ooAOK5Dgv9Kmoz2sl5a2Pv0_anohhlGI6Qj84vpmXE2zWOhkA8nPtGg0kmzSG9b9XeMV9JOkDBbwxW78cRcpJ-bFN5UYeXgry9PG3McTZgTgflD6QmuEsbWVlxzgoZCqsF06taYPECs27ayLrgjYg63RpwTbwHxzEKQ8YpsMiJukjX3MP-wIxBAkHpZIPFwWBK1e0PZ8Sr-n_6H8useVuF5R6T3GfyaA8Del6LW8EX-VFGQAewgBy4s"/>
+</div>
+<div class="text-center">
+<p class="font-body-md text-on-surface">純喀什米爾高領毛衣</p>
+<p class="font-caption text-on-surface-variant mt-xs">NT$ 36,000</p>
+</div>
+</div>
+<!-- Related Item 4 -->
+<a href="detail.html" class="flex flex-col gap-md group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-surface">
+<img alt="Related 4" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A full-length wool overcoat in deep midnight navy, presented on a minimalist hanger against a light grey wall. The lighting is diffused and atmospheric, highlighting the structured shoulders and fluid drape of the high-quality wool. The visual style is editorial and premium, emphasizing clean lines and understated luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn_SmkpzSJbxZPbM1jul8lCTtwElePcOvzXbTxLeYz167gbFQq9SUqOL1CiqG8XQmFfDhjc3BSeaegDKim6A2mQq3jPPmkhrwJoSg2X23WaUkpcdnARSHJ2aJw4xkOItbq9BSc7PiahIaLw7DGtR1kGBAs2-7__JbdC2zsrNaDHxWajb-IMNzNpXfNo_qOHbd4G4DL_QM3wnGMBq1ScPXs6aUeJua60ni6kWoZZG3jR2ZglocYbcFxomZM3GLzoCzrDMz06JzvTS8"/>
+</div>
+<div class="text-center">
+<p class="font-body-md text-on-surface">經典雙排釦大衣</p>
+<p class="font-caption text-on-surface-variant mt-xs">NT$ 112,000</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-xxl bg-surface-container-low dark:bg-tertiary-container border-t border-outline-variant dark:border-tertiary-container">
+<div class="max-w-7xl mx-auto px-margin flex flex-col md:flex-row justify-between items-start gap-lg">
+<div class="flex flex-col gap-md">
+<a href="index.html" class="font-label-caps text-label-caps font-bold text-primary dark:text-on-tertiary uppercase cursor-pointer">LUXE ATELIER</a>
+<p class="font-caption text-caption text-on-surface-variant dark:text-on-tertiary-fixed-variant">© 2024 LUXE ATELIER. All Rights Reserved.</p>
+</div>
+<div class="flex flex-wrap gap-xl">
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-caps text-label-caps text-primary dark:text-on-tertiary mb-xs">Customer Care</h4>
+<a class="font-caption text-caption text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors inline-block transition-transform hover:-translate-y-px" href="#">Contact</a>
+<a class="font-caption text-caption text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors inline-block transition-transform hover:-translate-y-px" href="#">Shipping</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-caps text-label-caps text-primary dark:text-on-tertiary mb-xs">Legal</h4>
+<a class="font-caption text-caption text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors inline-block transition-transform hover:-translate-y-px" href="#">Privacy</a>
+<a class="font-caption text-caption text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors inline-block transition-transform hover:-translate-y-px" href="#">Terms</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-caps text-label-caps text-primary dark:text-on-tertiary mb-xs">Connect</h4>
+<a class="font-caption text-caption text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors inline-block transition-transform hover:-translate-y-px" href="#">Instagram</a>
+<a class="font-caption text-caption text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors inline-block transition-transform hover:-translate-y-px" href="#">Newsletter</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
